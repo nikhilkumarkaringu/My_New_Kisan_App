@@ -1,0 +1,24 @@
+kind = "mobile"
+previewPath = "/"
+title = "KISAN Smart Farming"
+description = "A native farming companion for Indian farmers with multilingual onboarding, farmer profiles, crop guidance, live weather, fertilizer planning, pest diagnosis, cash-crop advice, and government scheme updates."
+version = "1.0.0"
+id = "artifacts/kisan-smart-farming"
+router = "expo-domain"
+
+[[services]]
+name = "expo"
+ensurePreviewReachable = "/status"
+paths = [ "/" ]
+localPort = 23986
+
+[services.development]
+run = "pnpm --filter @workspace/kisan-smart-farming run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kisan-smart-farming", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/kisan-smart-farming", "run", "serve" ]
+
+[services.env]
+PORT = "23986"
+BASE_PATH = "/"

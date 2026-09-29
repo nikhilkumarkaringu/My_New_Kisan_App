@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "KISAN Smart Farming",
+    "slug": "kisan-smart-farming",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "kisan-smart-farming",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.karingunikhil.kisan",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "KISAN uses your location to show a local weather forecast.",
+        "NSCameraUsageDescription": "KISAN uses the camera to help you document crop issues.",
+        "NSPhotoLibraryUsageDescription": "KISAN uses your photo library to review crop images."
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F7F1"
+    },
+    "android": {
+      "package": "com.karingunikhil.kisan",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION", "CAMERA"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#F7F7F1"
+      }
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
